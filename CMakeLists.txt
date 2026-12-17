@@ -45,11 +45,21 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
+        FreeRTOS/portable/GCC/ARM-CM3/port.c
+        FreeRTOS/portable/MemMang/heap_4.c
+        FreeRTOS/Src/event_groups.c
+        FreeRTOS/Src/list.c
+        FreeRTOS/Src/queue.c
+        FreeRTOS/Src/stream_buffer.c
+        FreeRTOS/Src/tasks.c
+        FreeRTOS/Src/timers.c
 )
 
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined include paths
+        FreeRTOS/portable/GCC/ARM-CM3
+        FreeRTOS/include
 )
 
 # Add project symbols (macros)
